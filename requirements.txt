@@ -1,0 +1,18 @@
+# LangChain (ÚLTIMA versión con RetrievalQA)
+langchain==0.2.17
+langchain-community==0.2.17
+
+# Vector store
+chromadb
+
+# Embeddings
+sentence-transformers>=2.2
+langchain-huggingface>=0.0.3
+
+# LLMs
+langchain-groq>=0.0.6
+
+# App
+streamlit>=1.30
+pandas>=2.0
+python-dotenv>=1.0
